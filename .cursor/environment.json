@@ -1,0 +1,19 @@
+{
+  "name": "curso-testes-automatizados-e-ia-generativa",
+  "install": "cd server && npm ci && cd ../emoji-mart && npm ci",
+  "terminals": [
+    {
+      "name": "api-server",
+      "command": "cd server && npm start"
+    },
+    {
+      "name": "emoji-mart",
+      "command": "cd emoji-mart && npm run dev -- --host"
+    },
+    {
+      "name": "meal-suggestion",
+      "command": "cd meal-suggestion && python3 -m http.server 8080"
+    }
+  ],
+  "ports": [3001, 5173, 8080]
+}
